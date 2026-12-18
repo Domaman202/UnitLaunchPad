@@ -158,7 +158,7 @@ open class UnitLunchPad(name: String) : UnitBlock(name) {
     override fun setBars() {
         super.setBars()
         addBar("progress") { e: UnitLunchPadBuild? ->
-            Bar({ "Прогресс: ${((e?.progress ?: 0f).coerceIn(0f, 1f) * 100f).toInt()}%" }, Pal.ammo) { e?.progress ?: 0f }
+            Bar({ "Прогресс: ${((e?.progress ?: 0f).coerceIn(0f, 1f) * 100f).toInt()}%" }, { Pal.ammo }) { e?.progress ?: 0f }
         }
     }
 
